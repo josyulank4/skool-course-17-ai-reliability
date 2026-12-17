@@ -1,0 +1,6 @@
+"""Lab 6 program — Course 17, AI Reliability Engineering."""
+import os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", ".."))
+from actionrank.rank import demo
+
+demo()
